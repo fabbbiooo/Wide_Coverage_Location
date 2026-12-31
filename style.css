@@ -1,0 +1,166 @@
+
+/* */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+.header_ {
+    cursor: pointer;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0.88px;
+    text-align: center;
+    display: inline-block;
+    margin: 40px 0px 0px 40px;
+    color: #17233D;
+
+}
+
+.button1 {
+    width: 124px;
+    height: 51px;
+    opacity: 1;
+    border-radius: 6px;
+    border-width: 1px;
+    background: #6FBF44;
+    border: 1px solid #4CB538;
+    color: white;
+    margin: 0px 0px 0px 12px;
+    cursor: pointer;
+}
+
+h1 {
+    color: #161A49;
+    font-weight: 700;
+    font-size: 62px;
+    line-height: 82px;
+    letter-spacing: 0.6px;
+    width: 582px;
+    height: 164px;
+}
+
+p {
+    width: 493px;
+    height: 99px;
+    top: 553px;
+    left: 801px;
+    opacity: 1;
+    color: #4B505A;
+}
+
+.button2 {
+    color: #6FBF44;
+    font-weight: 500px;
+    font-size: 18px;
+    line-height: 100%;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+
+}
+
+.left {
+    display: inline-block;
+}
+
+.left img {
+    position: relative;
+    top: 80px;
+}
+
+.right {
+    display: inline-block;
+}
+
+p {
+    margin: 20px 0px 0px 0px;
+}
+
+
+@media screen and (max-width: 1200px) {
+
+    .left and {
+        width: 100%;
+        margin: 0;
+    }
+
+    .left img {
+        display: block;
+        width: 90%;
+        max-width: 312px;
+        height: auto;
+        margin: 0 auto;
+        position: static;
+    }
+
+    .right {
+        width: 90%;
+        /*ocupa 90% da largura disponivel na tela*/
+        margin: 0 auto;
+        /*0 pixels top and botton, 
+        automatico right and left*/
+    }
+
+    .header_ {
+        display: none;
+    }
+
+    header {
+        width: 100%;
+    }
+
+    .button1 {
+        display: block;
+        width: 20%;
+        max-width: 124px;
+        height: 40px;
+        margin: 20px 5% 50px auto;
+        /*margin: 10px 20px 50px auto;*/
+        font-size: clamp(10px, 3vw, 16px);
+        /* 10px - Tamanho mínimo da fonte.
+        3 vw - Tamanho proporcional à largura da tela.
+        16px - Tamanho máximo da fonte.*/
+    }
+
+    h1 {
+        width: 100%;
+        height: auto;
+        font-weight: 700px;
+        /*font-size: 30px;*/
+        font-size: clamp(20px, 5vw, 30px);
+        /*clamp: adapta ao tamanho da tela*/
+        line-height: 30px;
+        letter-spacing: 0.6px;
+        text-align: center;
+    }
+
+    p {
+        width: 100%;
+        height: auto;
+        font-weight: 400px;
+        font-size: 18px;
+        line-height: 33px;
+        letter-spacing: 0.5px;
+        text-align: center;
+    }
+
+    .button2 {
+        margin: 15px auto 50px;
+        display: block;
+    }
+
+    main {
+        display: flex;
+        /*Ativa o Flexbox.*/
+        flex-direction: column-reverse;
+        /*Organiza os elementos verticalmente e inverte sua ordem.*/
+        align-items: center
+            /*Centraliza os elementos horizontalmente.*/
+        ;
+    }
+}
