@@ -1,5 +1,4 @@
 
-/* */
 
 * {
     margin: 0;
@@ -71,6 +70,7 @@ p {
 .left img {
     position: relative;
     top: 80px;
+    margin: 0 0px 0 20px;
 }
 
 .right {
